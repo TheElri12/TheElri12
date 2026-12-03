@@ -1,12 +1,6 @@
 `TheElri12.jar               —⠀❐⠀⤬`
 > #• Bester Minecraft Client:
 > https://nrc.gg/invite/TheElri12
-> • AmethystSMP:
-> https://theelri12.de/
-> • Cloudz Netzwerk:
-> https://theelri12.de/cloudz
-> • Mein Discord:
-> https://discord.gg/hZgVGmPWRN
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=gruvbox)
